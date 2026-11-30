@@ -4,8 +4,8 @@ class Category:
         self.ledger = []
 
     def deposit(self, amount, description=''):
-    if amount > 0:
-       self.ledger.append({"amount": amount, "description": description})
+        if amount > 0:
+           self.ledger.append({"amount": amount, "description": description})
 
     def withdraw(self, amount, description=''):
         if self.check_funds(amount):
